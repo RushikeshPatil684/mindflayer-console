@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hawkins Lab — NeuroLink Core</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="scanline"></div>
+    <div class="container">
+        <div class="terminal-window">
+            <header class="terminal-header">
+                <h1>Hawkins Lab — NeuroLink Core</h1>
+                <div class="status-indicator">
+                    <span class="status-dot"></span>
+                    <span class="status-text">SYSTEM ONLINE</span>
+                </div>
+            </header>
+            
+            <div class="terminal-content">
+                <div class="story-section">
+                    <p class="story-text">
+                        NeuroLink Processor System v2.1. The core JavaScript module has been corrupted and contains 
+                        classified encryption keys embedded within its obfuscated structure. All output is scrambled for security purposes.
+                    </p>
+                    <p class="clue-text">
+                        Not everything computed is true. Sometimes you must read the machine's mind.
+                    </p>
+                </div>
+                
+                <div class="scan-section">
+                    <button id="scanBtn" class="btn btn-primary">Run Core Scan</button>
+                    <div id="scanOutput" class="output-box"></div>
+                </div>
+                
+                <div class="unlock-section">
+                    <h2>Unlock Terminal</h2>
+                    <p class="hint-text">Enter the decrypted key to unlock the system:</p>
+                    <div class="input-group">
+                        <input 
+                            type="text" 
+                            id="codeInput" 
+                            class="code-input" 
+                            placeholder="Enter unlock code..."
+                            autocomplete="off"
+                            spellcheck="false"
+                        >
+                        <button id="unlockBtn" class="btn btn-danger">Unlock</button>
+                    </div>
+                    <div id="result" class="result-box"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/app.js"></script>
+</body>
+</html>
